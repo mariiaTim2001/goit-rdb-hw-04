@@ -1,0 +1,39 @@
+USE LibraryManagement;
+
+INSERT INTO authors (author_name) VALUES 
+('Дж. Р. Р. Толкін'),
+('Агата Крісті'),
+('Стівен Кінг'),
+('Габріель Гарсія Маркес'),
+('Харпер Лі');
+
+INSERT INTO genres (genre_name) VALUES 
+('Фентезі'),
+('Детектив'),
+('Жахи'),
+('Магічний реалізм'),
+('Драма');
+
+INSERT INTO books (title, publication_year, author_id, genre_id) VALUES 
+('Володар перснів: Братство персня', 1954, 1, 1),
+('Вбивство у Східному експресі', 1934, 2, 2),
+('Сяйво', 1977, 3, 3),
+('Сто років самотності', 1967, 4, 4),
+('Убити пересмішника', 1960, 5, 5),
+('Гобіт', 1937, 1, 1);
+
+INSERT INTO users (username, email) VALUES 
+('annareader', 'anna.reader@gmail.com'),
+('bookworm42', 'bookworm42@yahoo.com'),
+('mysteryfan', 'mystery.fan@ukr.net'),
+('fantasylover', 'fantasy.lover@outlook.com'),
+('stephenkingfan', 'skfan2025@mail.com');
+
+INSERT INTO borrowed_books (book_id, user_id, borrow_date, return_date) VALUES 
+(1, 1, '2025-11-20', '2025-12-05'),
+(2, 2, '2025-12-01', '2025-12-12'),
+(3, 3, '2025-12-05', NULL), 
+(4, 4, '2025-11-15', '2025-12-10'),
+(5, 5, '2025-12-08', NULL),
+(6, 1, '2025-12-10', NULL),
+(1, 4, '2025-12-12', NULL);
